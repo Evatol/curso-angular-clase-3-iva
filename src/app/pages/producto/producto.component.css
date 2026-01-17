@@ -1,0 +1,66 @@
+.wrap {
+  max-width: 980px;
+  margin: 24px auto;
+  padding: 0 16px;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+}
+
+.head h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+.sub {
+  margin: 6px 0 18px;
+  color: #6b7280;
+}
+
+.card {
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.tbl {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.tbl th,
+.tbl td {
+  padding: 12px 14px;
+  border-bottom: 1px solid #f1f5f9;
+  vertical-align: top;
+}
+
+.tbl thead th {
+  background: #f8fafc;
+  font-weight: 600;
+  text-align: left;
+}
+
+.tbl tbody tr:hover {
+  background: #f9fafb;
+}
+
+.right {
+  text-align: right;
+  white-space: nowrap;
+}
+
+.muted {
+  color: #6b7280;
+}
+
+.state {
+  padding: 12px 14px;
+  border: 1px dashed #cbd5e1;
+  border-radius: 10px;
+  background: #f8fafc;
+}
+
+.state.error {
+  border-color: #fecaca;
+  background: #fff1f2;
+}

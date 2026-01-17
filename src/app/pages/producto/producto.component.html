@@ -1,0 +1,34 @@
+<section class="wrap">
+  <header class="head">
+    <h1>Productos</h1>
+    <p class="sub">Lista desde FakeStore API</p>
+    <p class="sub">Hora de consulta: <b>{{ ahora }}</b></p>
+  </header>
+
+  @if (cargando) {
+    <div class="state">Cargando...</div>
+  } @else if (error) {
+    <div class="state error">{{ error }}</div>
+  } @else {
+    <div class="card">
+      <table class="tbl">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Producto</th>
+            <th class="right">Precio</th>
+          </tr>
+        </thead>
+        <tbody>
+          @for (p of productos; track p.id) {
+            <tr>
+              <td class="muted">{{ p.id }}</td>
+              <td>{{ p.title }}</td>
+              <td class="right">${{ p.price }}</td>
+            </tr>
+          }
+        </tbody>
+      </table>
+    </div>
+  }
+</section>
