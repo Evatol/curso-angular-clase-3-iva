@@ -17,6 +17,8 @@
             <th>#</th>
             <th>Producto</th>
             <th class="right">Precio</th>
+            <th class="right">IVA (10%)</th>
+            <th class="right">Precio Total</th>
           </tr>
         </thead>
         <tbody>
@@ -25,6 +27,12 @@
               <td class="muted">{{ p.id }}</td>
               <td>{{ p.title }}</td>
               <td class="right">${{ p.price }}</td>
+              <td class="right">
+                  ${{ ivaService.calcularIva(p.price) }}
+              </td>
+              <td class="right">
+                  ${{ ivaService.calcularTotal(p.price) }}
+              </td>
             </tr>
           }
         </tbody>

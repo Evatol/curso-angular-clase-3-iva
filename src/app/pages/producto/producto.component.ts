@@ -2,6 +2,7 @@ import { Component } from '@angular/core';
 import { Producto, ProductoService } from '../../services/producto.service';
 import { CommonModule } from '@angular/common';
 import { DatetimeService } from '../../services/datetime.service';
+import { IvaService } from '../../iva.service';
 
 @Component({
   selector: 'app-producto',
@@ -15,7 +16,8 @@ export class ProductoComponent {
   error = '';
   ahora='';
   constructor(private dt: DatetimeService, 
-    private productoService: ProductoService){
+    private productoService: ProductoService,
+    public ivaService: IvaService){
        this.ahora = this.dt.format(this.dt.now());
 
 
